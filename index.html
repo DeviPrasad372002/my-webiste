@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prasad - DevOps Engineer specializing in AWS, Kubernetes, Docker, Terraform and CI/CD automation.">
+  <title>Prasad | DevOps Engineer</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    :root {
+      --bg: #0b1120;
+      --card: #111c30;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --border: #263449;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(11,17,32,.95);
+      border-bottom: 1px solid var(--border);
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 23px;
+      font-weight: bold;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 25px;
+      list-style: none;
+    }
+
+    .nav-links a:hover {
+      color: var(--accent);
+    }
+
+    .hero {
+      min-height: 570px;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+    }
+
+    .hero-content {
+      max-width: 760px;
+    }
+
+    .tag {
+      color: var(--accent);
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 13px;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      line-height: 1.15;
+      margin: 20px 0;
+    }
+
+    h1 span {
+      color: var(--accent);
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 18px;
+      max-width: 650px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 23px;
+      border-radius: 7px;
+      background: var(--accent);
+      color: #06111f;
+      font-weight: bold;
+      transition: .2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      opacity: .9;
+    }
+
+    .btn-outline {
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      background: transparent;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      font-size: 32px;
+      margin-bottom: 35px;
+    }
+
+    .section-title span {
+      color: var(--accent);
+    }
+
+    .about-text {
+      max-width: 800px;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 25px;
+      border-radius: 12px;
+      transition: .2s;
+    }
+
+    .card:hover {
+      border-color: var(--accent);
+      transform: translateY(-5px);
+    }
+
+    .card h3 {
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 10px 17px;
+      border-radius: 6px;
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      color: var(--muted);
+      margin-bottom: 25px;
+    }
+
+    .socials {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    @media (max-width: 650px) {
+      nav {
+        flex-direction: column;
+        padding: 15px 0;
+      }
+
+      .nav-links {
+        gap: 14px;
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 13px;
+      }
+
+      .hero {
+        min-height: 480px;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <nav class="container">
+    <a href="#" class="logo">Prasad.dev</a>
+
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section class="hero container">
+    <div class="hero-content">
+      <div class="tag">HELLO, WORLD! I'M</div>
+
+      <h1>Prasad<br>
+        <span>DevOps Engineer</span>
+      </h1>
+
+      <p>
+        I build, automate and maintain scalable infrastructure
+        and reliable deployment pipelines. Passionate about
+        Cloud Computing, DevOps, Automation and Infrastructure
+        as Code.
+      </p>
+
+      <div class="buttons">
+        <a href="#projects" class="btn">View My Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About <span>Me</span></h2>
+
+      <p class="about-text">
+        I am a DevOps Engineer interested in building
+        reliable, scalable and automated infrastructure.
+        I enjoy working with cloud technologies, containerization,
+        CI/CD pipelines, monitoring and infrastructure automation.
+
+        My goal is to simplify software delivery through
+        automation and modern DevOps practices.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>Cloud Platforms</h3>
+          <p>AWS, Azure, Cloud Infrastructure</p>
+        </div>
+
+        <div class="card">
+          <h3>Containers</h3>
+          <p>Docker, Kubernetes, Helm</p>
+        </div>
+
+        <div class="card">
+          <h3>CI/CD</h3>
+          <p>Jenkins, GitHub Actions, GitLab CI/CD</p>
+        </div>
+
+        <div class="card">
+          <h3>Infrastructure as Code</h3>
+          <p>Terraform, Ansible, CloudFormation</p>
+        </div>
+
+        <div class="card">
+          <h3>Monitoring</h3>
+          <p>Prometheus, Grafana, ELK Stack</p>
+        </div>
+
+        <div class="card">
+          <h3>Operating Systems</h3>
+          <p>Linux, Shell Scripting, Python, Git</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNOLOGY STACK -->
+  <section id="technology">
+    <div class="container">
+      <h2 class="section-title">Technology <span>Stack</span></h2>
+
+      <div class="skill-list">
+        <span class="skill">AWS</span>
+        <span class="skill">Docker</span>
+        <span class="skill">Kubernetes</span>
+        <span class="skill">Terraform</span>
+        <span class="skill">Jenkins</span>
+        <span class="skill">GitHub Actions</span>
+        <span class="skill">Ansible</span>
+        <span class="skill">Linux</span>
+        <span class="skill">Python</span>
+        <span class="skill">Bash</span>
+        <span class="skill">Prometheus</span>
+        <span class="skill">Grafana</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Featured <span>Projects</span></h2>
+
+      <div class="grid">
+
+        <div class="card">
+          <h3>CI/CD Automation</h3>
+          <p>
+            Automated application build, testing and deployment
+            using Jenkins and GitHub Actions.
+          </p>
+          <br>
+          <a href="https://github.com/" target="_blank"
+             rel="noopener noreferrer" class="tag">
+            GitHub Repository →
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>Kubernetes Deployment</h3>
+          <p>
+            Containerized application deployment and
+            orchestration using Docker and Kubernetes.
+          </p>
+          <br>
+          <a href="https://github.com/" target="_blank"
+             rel="noopener noreferrer" class="tag">
+            GitHub Repository →
+          </a>
+        </div>
+
+        <div class="card">
+          <h3>Infrastructure Automation</h3>
+          <p>
+            Infrastructure provisioning and configuration
+            automation using Terraform and Ansible.
+          </p>
+          <br>
+          <a href="https://github.com/" target="_blank"
+             rel="noopener noreferrer" class="tag">
+            GitHub Repository →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Let's <span>Connect</span></h2>
+
+      <p>
+        Interested in DevOps, Cloud Computing and Automation?
+        Feel free to connect with me.
+      </p>
+
+      <a href="mailto:YOUR_EMAIL@example.com" class="btn">
+        Send Me an Email
+      </a>
+
+      <div class="socials">
+        <a href="https://github.com/YOUR_USERNAME"
+           target="_blank" rel="noopener noreferrer">GitHub</a>
+
+        <a href="https://linkedin.com/in/YOUR_PROFILE"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© <span id="year"></span> Prasad. Built with HTML & CSS.</p>
+  <p>Hosted with Cloudflare Pages.</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
